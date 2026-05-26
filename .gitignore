@@ -16,7 +16,6 @@ env/
 
 
 # Data files (too large for GitHub)
-data/
 *.csv
 *.xlsx
 *.json

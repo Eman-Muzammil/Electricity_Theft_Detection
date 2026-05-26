@@ -36,10 +36,11 @@ a real-world benchmark dataset widely used in electricity theft detection resear
 ```
 electricity-theft-detection/
 │
-├── README.md                          ← this file
-├── requirements.txt                   ← libraries to install
-├── .gitignore                         ← files to exclude from git          
-│
+├── README.md                          
+├── requirements.txt                   
+├── .gitignore                         
+└── data/
+|  ├── DOWNLOAD_DATA.md
 └── src/
     ├── mlproject.ipynb
 ```
