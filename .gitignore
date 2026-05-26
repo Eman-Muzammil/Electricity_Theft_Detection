@@ -13,7 +13,7 @@ env/
 
 # Jupyter notebooks checkpoints
 .ipynb_checkpoints/
-*.ipynb
+
 
 # Data files (too large for GitHub)
 data/

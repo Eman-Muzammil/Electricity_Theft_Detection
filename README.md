@@ -38,16 +38,10 @@ electricity-theft-detection/
 │
 ├── README.md                          ← this file
 ├── requirements.txt                   ← libraries to install
-├── .gitignore                         ← files to exclude from git
-│
-├── data/
-│   └── datasetsmall.csv               ← place your dataset here
+├── .gitignore                         ← files to exclude from git          
 │
 └── src/
-    ├── complete_pipeline.py           ← full preprocessing pipeline (Steps 1–8)
-    ├── lr_vs_rf_final.py              ← model training, evaluation & comparison
-    ├── phase3_step7_fix_imbalance.py  ← SMOTE class imbalance fix (Step 7)
-    └── phase4_step8_split_and_validate.py ← cross validation (Step 8)
+    ├── mlproject.ipynb
 ```
 
 ---
@@ -160,14 +154,9 @@ pip install -r requirements.txt
 
 Download `datasetsmall.csv` and place it in the `data/` folder.
 
-**4. Run the full pipeline**
+**4. Train and evaluate models**
 ```bash
-python src/complete_pipeline.py
-```
-
-**5. Train and evaluate models**
-```bash
-python src/lr_vs_rf_final.py
+python src/mlproject.ipynb
 ```
 
 ---
@@ -196,7 +185,7 @@ python src/lr_vs_rf_final.py
 
 ## Author
 
-**Eman** — BS Data Science Student
+**Eman Muzamil** — BS Computer Science Student
 
 ---
 
